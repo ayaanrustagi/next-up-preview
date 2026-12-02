@@ -1,31 +1,30 @@
 2:"$Sreact.fragment"
-3:"/next-up-preview/_next/static/chunks/3qfy96eoyh-ek.js"
-4:"/next-up-preview/_next/static/chunks/11zrlm2t7otmb.js"
+3:"/next-up-preview/_next/static/chunks/0wdalqwvv8uyi.js"
+4:"/next-up-preview/_next/static/chunks/1rurlmdz2j-xu.js"
 5:"/next-up-preview/_next/static/chunks/2solhftf-abrn.js"
 6:I[39756,["$3","$4","$5"],"default"]
 7:I[37457,["$3","$4","$5"],"default"]
-c:"/next-up-preview/_next/static/chunks/0k_ec0997um2q.js"
-d:I[22016,["$3","$4","$5","$c"],""]
-e:I[16819,["$3","$4","$5","$c"],"PixelEdge"]
-f:I[97367,["$3","$4","$5"],"OutletBoundary"]
-10:"$Sreact.suspense"
-13:"ViewportBoundary"
+c:I[22016,["$3","$4","$5"],""]
+d:I[97367,["$3","$4","$5"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$3","$4","$5"],"$11"]
+13:"MetadataBoundary"
 14:I[97367,["$3","$4","$5"],"$13"]
-15:"MetadataBoundary"
-16:I[97367,["$3","$4","$5"],"$15"]
-17:I[27201,["$3","$4","$5"],"IconMark"]
-:HL["/next-up-preview/_next/static/chunks/3u77sbefei5td.css","style"]
+15:I[27201,["$3","$4","$5"],"IconMark"]
+:HL["/next-up-preview/_next/static/chunks/1rrgai2_lkq1i.css","style"]
+:HL["/next-up-preview/_next/static/chunks/0-910xbibmh70.css","style"]
 9:X
 9:C
 a:X
-b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"children":["$","section",null,{"className":"-tqKBG_field -tqKBG_orange ","children":[["$","div",null,{"className":"-tqKBG_body","children":["$","div",null,{"className":"sxuMuG_card","children":[["$","svg",null,{"className":"nu-logo sxuMuG_mark","viewBox":"0 0 100 100","role":"img","aria-label":"Next Up","fill":"currentColor","children":[["$","rect",null,{"x":"4","y":"52","width":"20","height":"20","rx":"4"}],["$","rect",null,{"x":"28","y":"52","width":"20","height":"20","rx":"4"}],["$","rect",null,{"x":"52","y":"52","width":"20","height":"20","rx":"4"}],["$","rect",null,{"className":"hop","x":"76","y":"28","width":"20","height":"20","rx":"4","fill":"#FA560C"}],null]}],["$","h1",null,{"className":"sxuMuG_title","children":"This page isn't next up."}],["$","p",null,{"className":"sxuMuG_sub","children":"The link may be old, or the page moved. These are a good place to start."}],["$","div",null,{"className":"sxuMuG_links","children":[["$","$Ld",null,{"href":"/","className":"sxuMuG_dark","children":"Home"}],["$","$Ld",null,{"href":"/projects","children":"Projects"}],["$","$Ld",null,{"href":"/students","children":"For students"}]]}]]}]}],["$","$Le",null,{"color":"#ffffff","seed":41}]]}]}],[["$","link","0",{"rel":"stylesheet","href":"/next-up-preview/_next/static/chunks/3u77sbefei5td.css","precedence":"next"}],["$","script","script-0",{"src":"/next-up-preview/_next/static/chunks/0k_ec0997um2q.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$a"}}]]
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"children":["$","section",null,{"className":"-tqKBG_field -tqKBG_orange ","children":["$","div",null,{"className":"sxuMuG_card","children":[["$","svg",null,{"className":"nu-logo sxuMuG_mark","viewBox":"0 0 100 100","role":"img","aria-label":"Next Up","fill":"currentColor","children":[["$","rect",null,{"x":"4","y":"52","width":"20","height":"20","rx":"4"}],["$","rect",null,{"x":"28","y":"52","width":"20","height":"20","rx":"4"}],["$","rect",null,{"x":"52","y":"52","width":"20","height":"20","rx":"4"}],["$","rect",null,{"className":"hop","x":"76","y":"28","width":"20","height":"20","rx":"4","fill":"#FA560C"}],null]}],["$","h1",null,{"className":"sxuMuG_title","children":"This page isn't next up."}],["$","p",null,{"className":"sxuMuG_sub","children":"The link may be old, or the page moved. These are a good place to start."}],["$","div",null,{"className":"sxuMuG_links","children":[["$","$Lc",null,{"href":"/","className":"sxuMuG_dark","children":"Home"}],["$","$Lc",null,{"href":"/projects","children":"Projects"}],["$","$Lc",null,{"href":"/students","children":"For students"}]]}]]}]}]}],[["$","link","0",{"rel":"stylesheet","href":"/next-up-preview/_next/static/chunks/1rrgai2_lkq1i.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/next-up-preview/_next/static/chunks/0-910xbibmh70.css","precedence":"next"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$a"}}]]
 1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Next Up · Austin student talent, Modus-reviewed"}],["$","meta","1",{"name":"description","content":"Austin local businesses get fixed-price remote projects done by vetted students."}],["$","link","2",{"rel":"icon","href":"/next-up-preview/icon.svg?icon.1zs9ortjbt-7r.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$a"}},"a":"$@19","u":"$@1a","b":"9DoF2a73vTytJaSkUXgR7"}
-11:null
-1a:true
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Next Up · Austin student talent, Modus-reviewed"}],["$","meta","1",{"name":"description","content":"Austin local businesses get fixed-price remote projects done by vetted students."}],["$","link","2",{"rel":"icon","href":"/next-up-preview/icon.svg?icon.1zs9ortjbt-7r.svg","sizes":"any","type":"image/svg+xml"}],["$","$L15","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$a"}},"a":"$@17","u":"$@18","b":"p2_KUc36kgBQ5fbMyugZx"}
+f:null
+18:true
 a:300
 a:C
-19:0
+17:0
 8:"$undefined"
-18:"$undefined"
-12:"$undefined"
+16:"$undefined"
+10:"$undefined"
