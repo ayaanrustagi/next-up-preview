@@ -122,7 +122,24 @@
   transform: scale(1.02);
 }
 
+.fa-visual {
+  position: absolute; inset: 0;
+  display: grid; place-items: center;
+  opacity: 0;
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.fa-visual.active { opacity: 1; }
+.fa-visual-card {
+  font-size: min(20px, 3.4vh);
+  border-radius: 1.6em;
+  box-shadow: 0 40px 70px -36px rgba(17, 17, 16, 0.55);
+  transform: rotate(-4deg) translateY(30px) scale(0.92);
+  transition: transform 0.9s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.fa-visual.active .fa-visual-card { transform: rotate(-3deg); }
+
 @media (max-width: 900px) {
+  .fa-visual-card { font-size: 1.55vh; }
   .fa-stage { grid-template-columns: 1fr; grid-template-rows: auto 40vh; }
   .fa-panel-left { padding: 32px 24px; }
   .fa-eyebrow { margin-bottom: 32px; }
@@ -133,4 +150,4 @@
     transition-duration: 0.15s !important;
   }
 }
-`;e.s(["default",0,function({eyebrow:e="",items:i=n,defaultOpen:s=0}){let[r,l]=(0,t.useState)(s),[f,c]=(0,t.useState)(s);return(0,a.jsxs)(a.Fragment,{children:[(0,a.jsx)("style",{children:o}),(0,a.jsxs)("div",{className:"fa-stage",children:[(0,a.jsxs)("aside",{className:"fa-panel-left",children:[e?(0,a.jsx)("span",{className:"fa-eyebrow",children:e}):null,(0,a.jsx)("div",{className:"fa-faq",children:i.map((e,t)=>(0,a.jsxs)("div",{className:`fa-item${r===t?" open":""}`,children:[(0,a.jsxs)("button",{className:"fa-row",type:"button","aria-expanded":r===t,"aria-controls":`fa-answer-${e.num}`,id:`fa-question-${e.num}`,onClick:()=>{r===t?l(null):(l(t),c(t))},children:[(0,a.jsx)("span",{className:"fa-q",children:e.question}),(0,a.jsxs)("span",{className:"fa-icon","aria-hidden":"true",children:[(0,a.jsx)("span",{className:"fa-v"}),(0,a.jsx)("span",{className:"fa-h"})]})]}),(0,a.jsxs)("div",{className:"fa-body",id:`fa-answer-${e.num}`,role:"region","aria-labelledby":`fa-question-${e.num}`,"aria-hidden":r!==t,inert:r!==t,children:[(0,a.jsx)("div",{className:"fa-content-wrap",children:(0,a.jsx)("div",{className:"fa-content",children:(0,a.jsx)("p",{children:e.answer})})}),(0,a.jsx)("span",{className:"fa-spacer2"})]})]},e.num))})]}),(0,a.jsx)("aside",{className:"fa-panel-right","aria-hidden":"true",children:i.map((e,t)=>(0,a.jsx)("img",{className:f===t?"active":"",src:e.img,alt:"",draggable:!1},e.num))})]})]})}])}]);
+`;e.s(["default",0,function({eyebrow:e="",items:i=n,defaultOpen:s=0}){let[r,l]=(0,t.useState)(s),[f,c]=(0,t.useState)(s);return(0,a.jsxs)(a.Fragment,{children:[(0,a.jsx)("style",{children:o}),(0,a.jsxs)("div",{className:"fa-stage",children:[(0,a.jsxs)("aside",{className:"fa-panel-left",children:[e?(0,a.jsx)("span",{className:"fa-eyebrow",children:e}):null,(0,a.jsx)("div",{className:"fa-faq",children:i.map((e,t)=>(0,a.jsxs)("div",{className:`fa-item${r===t?" open":""}`,children:[(0,a.jsxs)("button",{className:"fa-row",type:"button","aria-expanded":r===t,"aria-controls":`fa-answer-${e.num}`,id:`fa-question-${e.num}`,onClick:()=>{r===t?l(null):(l(t),c(t))},children:[(0,a.jsx)("span",{className:"fa-q",children:e.question}),(0,a.jsxs)("span",{className:"fa-icon","aria-hidden":"true",children:[(0,a.jsx)("span",{className:"fa-v"}),(0,a.jsx)("span",{className:"fa-h"})]})]}),(0,a.jsxs)("div",{className:"fa-body",id:`fa-answer-${e.num}`,role:"region","aria-labelledby":`fa-question-${e.num}`,"aria-hidden":r!==t,inert:r!==t,children:[(0,a.jsx)("div",{className:"fa-content-wrap",children:(0,a.jsx)("div",{className:"fa-content",children:(0,a.jsx)("p",{children:e.answer})})}),(0,a.jsx)("span",{className:"fa-spacer2"})]})]},e.num))})]}),(0,a.jsx)("aside",{className:"fa-panel-right","aria-hidden":"true",children:i.map((e,t)=>e.visual?(0,a.jsx)("div",{className:`fa-visual${f===t?" active":""}`,style:{background:e.tone??"#ffe3d3"},children:(0,a.jsx)("div",{className:"fa-visual-card",children:e.visual})},e.num):(0,a.jsx)("img",{className:f===t?"active":"",src:e.img,alt:"",draggable:!1},e.num))})]})]})}])}]);
