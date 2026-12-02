@@ -1,0 +1,33 @@
+2:"$Sreact.fragment"
+3:"/next-up-preview/_next/static/chunks/08mika-44sn50.js"
+4:"/next-up-preview/_next/static/chunks/0_qw4tjpbi9gn.js"
+5:"/next-up-preview/_next/static/chunks/193nd99y0wkiz.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+c:"/next-up-preview/_next/static/chunks/2qiv38ws87_dk.js"
+d:I[32333,["$3","$4","$5","$c"],"PageIntro"]
+e:I[97041,["$3","$4","$5","$c"],"OfferMenu"]
+f:I[88097,["$3","$4","$5","$c"],"HowItRuns"]
+10:I[36476,["$3","$4","$5","$c"],"FinalCta"]
+11:I[97367,["$3","$4","$5"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$3","$4","$5"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$3","$4","$5"],"$17"]
+19:I[27201,["$3","$4","$5"],"IconMark"]
+:HL["/next-up-preview/_next/static/chunks/12woudfn2tn47.css","style"]
+9:X
+9:C
+a:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"children":[["$","$Ld",null,{"pill":"Fixed-price projects for Austin businesses","title":"Pick a project. Modus handles the rest.","sub":"Five small, clearly scoped projects, done remotely by a vetted Austin student and checked by Modus before you see them.","ctas":[{"label":"Request a project","href":"/apply/business"},{"label":"How a project runs","href":"#how-it-runs","kind":"line"}],"facts":["From $199","Scope confirmed within 48 hours","One revision + 14-day support"]}],["$","$Le",null,{"id":"menu"}],["$","$Lf",null,{"id":"how-it-runs","pill":"How a project runs","title":"From request to done, in seven steps.","steps":[{"title":"Request a project","text":"Pick one of the five projects and tell us what you need in a few lines, plus the booking tool and site builder you use."},{"title":"Modus confirms the scope","text":"Within 48 hours Modus confirms in writing what's in and what's out, and sends a secure payment link."},{"title":"Pay upfront","text":"You pay the fixed price by card. Nothing starts until the payment clears."},{"title":"Kickoff","text":"You grant delegated access, never your main password, and put your copy, photos or footage in a shared folder. A backup student is named."},{"title":"A vetted student builds it","text":"A Modus-vetted Austin student works remotely and posts an update on the work at least every 48 hours."},{"title":"Modus checks it","text":"Modus runs a written QA checklist on the deliverable. Nothing reaches you until it passes."},{"title":"You review it","text":"You get one revision round, then a 14-day support window. Access is revoked when the job closes."}]}],["$","$L10",null,{"title":"Not sure which one?","accent":"Ask in the request.","sub":"Pick the closest project and describe what you need in a few lines. Modus confirms the exact scope with you before anything is paid.","primary":{"label":"Request a project","href":"/apply/business"},"secondary":{"label":"For business owners","href":"/business"}}]]}],[["$","link","0",{"rel":"stylesheet","href":"/next-up-preview/_next/static/chunks/12woudfn2tn47.css","precedence":"next"}],["$","script","script-0",{"src":"/next-up-preview/_next/static/chunks/2qiv38ws87_dk.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$a"}}]]
+1:[["children",{"s":"projects","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Projects · Next Up"}],["$","meta","1",{"name":"description","content":"Five fixed-price projects for Austin businesses, done remotely by vetted students and checked by Modus."}],["$","link","2",{"rel":"icon","href":"/next-up-preview/icon.svg?icon.1zs9ortjbt-7r.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$a"}},"a":"$@1b","u":"$@1c","b":"l7H18zB_wVnJguqzo3E5A"}
+13:null
+1c:true
+a:300
+a:C
+1b:0
+8:"$undefined"
+1a:"$undefined"
+14:"$undefined"
