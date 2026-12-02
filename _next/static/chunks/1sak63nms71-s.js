@@ -115,9 +115,11 @@
     transform 1.2s cubic-bezier(0.22, 1, 0.36, 1),
     filter    0.8s cubic-bezier(0.22, 1, 0.36, 1);
 }
+/* The shown photo is sharp; only the outgoing one blurs as it fades, so each swap reads as a focus pull. */
 .fa-panel-right img.active {
   opacity: 1;
-  transform: scale(1.10);
+  filter: blur(0) saturate(1);
+  transform: scale(1.02);
 }
 
 @media (max-width: 900px) {

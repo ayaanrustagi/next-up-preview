@@ -115,9 +115,11 @@
     transform 1.2s cubic-bezier(0.22, 1, 0.36, 1),
     filter    0.8s cubic-bezier(0.22, 1, 0.36, 1);
 }
+/* The shown photo is sharp; only the outgoing one blurs as it fades, so each swap reads as a focus pull. */
 .fa-panel-right img.active {
   opacity: 1;
-  transform: scale(1.10);
+  filter: blur(0) saturate(1);
+  transform: scale(1.02);
 }
 
 @media (max-width: 900px) {
@@ -131,4 +133,4 @@
     transition-duration: 0.15s !important;
   }
 }
-`;e.s(["default",0,function({eyebrow:e="",items:i=n,defaultOpen:r=0}){let[s,f]=(0,t.useState)(r),[l,c]=(0,t.useState)(r);return(0,a.jsxs)(a.Fragment,{children:[(0,a.jsx)("style",{children:o}),(0,a.jsxs)("div",{className:"fa-stage",children:[(0,a.jsxs)("aside",{className:"fa-panel-left",children:[e?(0,a.jsx)("span",{className:"fa-eyebrow",children:e}):null,(0,a.jsx)("div",{className:"fa-faq",children:i.map((e,t)=>(0,a.jsxs)("div",{className:`fa-item${s===t?" open":""}`,children:[(0,a.jsxs)("button",{className:"fa-row",type:"button","aria-expanded":s===t,"aria-controls":`fa-answer-${e.num}`,id:`fa-question-${e.num}`,onClick:()=>{s===t?f(null):(f(t),c(t))},children:[(0,a.jsx)("span",{className:"fa-q",children:e.question}),(0,a.jsxs)("span",{className:"fa-icon","aria-hidden":"true",children:[(0,a.jsx)("span",{className:"fa-v"}),(0,a.jsx)("span",{className:"fa-h"})]})]}),(0,a.jsxs)("div",{className:"fa-body",id:`fa-answer-${e.num}`,role:"region","aria-labelledby":`fa-question-${e.num}`,"aria-hidden":s!==t,inert:s!==t,children:[(0,a.jsx)("div",{className:"fa-content-wrap",children:(0,a.jsx)("div",{className:"fa-content",children:(0,a.jsx)("p",{children:e.answer})})}),(0,a.jsx)("span",{className:"fa-spacer2"})]})]},e.num))})]}),(0,a.jsx)("aside",{className:"fa-panel-right","aria-hidden":"true",children:i.map((e,t)=>(0,a.jsx)("img",{className:l===t?"active":"",src:e.img,alt:"",draggable:!1},e.num))})]})]})}])}]);
+`;e.s(["default",0,function({eyebrow:e="",items:i=n,defaultOpen:s=0}){let[r,l]=(0,t.useState)(s),[f,c]=(0,t.useState)(s);return(0,a.jsxs)(a.Fragment,{children:[(0,a.jsx)("style",{children:o}),(0,a.jsxs)("div",{className:"fa-stage",children:[(0,a.jsxs)("aside",{className:"fa-panel-left",children:[e?(0,a.jsx)("span",{className:"fa-eyebrow",children:e}):null,(0,a.jsx)("div",{className:"fa-faq",children:i.map((e,t)=>(0,a.jsxs)("div",{className:`fa-item${r===t?" open":""}`,children:[(0,a.jsxs)("button",{className:"fa-row",type:"button","aria-expanded":r===t,"aria-controls":`fa-answer-${e.num}`,id:`fa-question-${e.num}`,onClick:()=>{r===t?l(null):(l(t),c(t))},children:[(0,a.jsx)("span",{className:"fa-q",children:e.question}),(0,a.jsxs)("span",{className:"fa-icon","aria-hidden":"true",children:[(0,a.jsx)("span",{className:"fa-v"}),(0,a.jsx)("span",{className:"fa-h"})]})]}),(0,a.jsxs)("div",{className:"fa-body",id:`fa-answer-${e.num}`,role:"region","aria-labelledby":`fa-question-${e.num}`,"aria-hidden":r!==t,inert:r!==t,children:[(0,a.jsx)("div",{className:"fa-content-wrap",children:(0,a.jsx)("div",{className:"fa-content",children:(0,a.jsx)("p",{children:e.answer})})}),(0,a.jsx)("span",{className:"fa-spacer2"})]})]},e.num))})]}),(0,a.jsx)("aside",{className:"fa-panel-right","aria-hidden":"true",children:i.map((e,t)=>(0,a.jsx)("img",{className:f===t?"active":"",src:e.img,alt:"",draggable:!1},e.num))})]})]})}])}]);
