@@ -6,6 +6,7 @@
 //     shapes: STICKER_SHAPES, textures: "img/field/", three: "vendor/three.module.min.js",
 //     headline: ["Anything", "is possible."], groundColor: 0x0000ff, count: 70, seed: 7,
 //     layout: null,            // or [[name, size, x, y, z, rx, ry, rz], …] to place by hand
+//     headlineFont: null,      // CSS font-family for the headline (waits for it to load); default Inter Display
 //     fallback: () => {},      // called when WebGL is unavailable (show flat images instead)
 //   })
 
@@ -19,7 +20,10 @@ const SWAY = { period: 8.4, peakAt: 2.1, tiltMid: -0.075, tilt: 0.28, rollMid: -
 const YAW = { period: 24, startAt: 3, amount: 0.18 };
 const POINTER_PULL = 0.05;
 const FIELD = { width: 30, height: 16, nearZ: 4, farZ: -26, clearW: 15, clearH: 5.5, size: [0.9, 2.3] };
-const HEADLINE = { font: '600 200px "Inter Display", "Helvetica Neue", Arial, sans-serif', lineHeight: 206, scale: 3.4, layers: 4, depth: 0.03 };
+const HEADLINE = { family: '"Inter Display", "Helvetica Neue", Arial, sans-serif', weight: 600, px: 200, lineHeight: 206, scale: 3.4, layers: 4, depth: 0.03 };
+// the headline's widest line, tilted by the sway, must fit across the view: narrow screens zoom out until it does
+const FIT_MARGIN = 1.3;
+const headlineFont = (family) => `${HEADLINE.weight} ${HEADLINE.px}px ${family || HEADLINE.family}`;
 
 const easeInOut = (t) => (t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2);
 const clamp01 = (v) => Math.min(1, Math.max(0, v));
@@ -70,12 +74,12 @@ function stickerGeometry(THREE, points, uvGenerator) {
   return geometry;
 }
 
-function headlineGroup(THREE, lines, shadowColor) {
+function headlineGroup(THREE, lines, shadowColor, family) {
   const canvas = document.createElement("canvas");
   canvas.width = 2048;
   canvas.height = Math.ceil(HEADLINE.lineHeight * lines.length + 60);
   const ctx = canvas.getContext("2d");
-  ctx.font = HEADLINE.font;
+  ctx.font = headlineFont(family);
   ctx.letterSpacing = "-8px";
   ctx.textAlign = "center";
   ctx.fillStyle = "#fff";
@@ -86,6 +90,8 @@ function headlineGroup(THREE, lines, shadowColor) {
   const plane = new THREE.PlaneGeometry(canvas.width / canvas.height, 1);
   const group = new THREE.Group();
   group.scale.set(HEADLINE.scale * (lines.length / 2), HEADLINE.scale * (lines.length / 2), 1);
+  const widest = Math.max(...lines.map((line) => ctx.measureText(line).width));
+  group.userData.width = (widest / canvas.height) * group.scale.y;
   for (let layer = HEADLINE.layers; layer >= 1; layer -= 1) {
     const back = new THREE.Mesh(plane, new THREE.MeshBasicMaterial({ map, color: shadowColor, alphaTest: 0.5, fog: false }));
     back.position.z = (-HEADLINE.depth * layer) / HEADLINE.layers;
@@ -106,7 +112,8 @@ function buildScene(THREE, canvas, width, height, options) {
   const camera = new THREE.PerspectiveCamera(FOV_DEG, width / height, 0.1, 120);
   const root = new THREE.Group();
   scene.add(root);
-  if (options.headline?.length) root.add(headlineGroup(THREE, options.headline, new THREE.Color(options.groundColor).multiplyScalar(0.92)));
+  const headline = options.headline?.length ? headlineGroup(THREE, options.headline, new THREE.Color(options.groundColor).multiplyScalar(0.92), options.headlineFont) : null;
+  if (headline) root.add(headline);
   const loader = new THREE.TextureLoader();
   const uv = planarUv(THREE);
   const cache = new Map();
@@ -132,8 +139,11 @@ function buildScene(THREE, canvas, width, height, options) {
     const h = canvas.parentElement.clientHeight;
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
+    const visibleWidth = 2 * CAMERA_Z * Math.tan((FOV_DEG * Math.PI) / 360) * camera.aspect;
+    camera.zoom = headline ? Math.min(1, visibleWidth / (headline.userData.width * FIT_MARGIN)) : 1;
     camera.updateProjectionMatrix();
   };
+  resize();
   return {
     resize,
     draw(seconds, pointer) {
@@ -160,6 +170,7 @@ export async function initStickerField(container, options) {
     const canvas = document.createElement("canvas");
     canvas.style.cssText = "display:block;width:100%;height:100%";
     container.replaceChildren(canvas);
+    if (settings.headlineFont && document.fonts) await document.fonts.load(headlineFont(settings.headlineFont)).catch(() => {});
     const scene = buildScene(THREE, canvas, container.clientWidth, container.clientHeight, settings);
     new ResizeObserver(() => scene.resize()).observe(container);
     const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
