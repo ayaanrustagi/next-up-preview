@@ -149,9 +149,9 @@ void main() {
 .fa-body p {
   padding: 0 0 26px 0;
   margin: 0;
-  font-family: 'Inter Tight', 'Inter', sans-serif;
-  font-size: 15px;
-  line-height: 1.48;
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.5;
   letter-spacing: -0.005em;
   color: rgba(255, 255, 255, 0.6);
 }
