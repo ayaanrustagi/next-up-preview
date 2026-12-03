@@ -1,5 +1,5 @@
 :HL["/next-up-preview/_next/static/chunks/2ql1aau75rqi9.css","style"]
-:HL["/next-up-preview/_next/static/chunks/0t42r42xjkq31.css","style"]
+:HL["/next-up-preview/_next/static/chunks/0zwxk6yybujcc.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"nmi9STOBqCFCo-sIdR3Yq","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"T8pmIfb4v7FJAORG2Ebjb","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
