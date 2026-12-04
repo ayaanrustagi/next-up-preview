@@ -199,11 +199,14 @@ void main() {
 .fa-visual.active .fa-visual-card { transform: rotate(-3deg); }
 /* 3D renders carry their own shadow, so the card frame goes. */
 .fa-visual-card:has(.fa-render) { border-radius: 0; box-shadow: none; }
-.fa-panel-right img.fa-render { position: static; display: block; width: min(420px, 34vw); height: auto; object-fit: contain; filter: none; transform: none; opacity: 1; }
+.fa-panel-right img.fa-render { position: static; display: block; width: min(250px, 19vw); height: auto; object-fit: contain; filter: drop-shadow(0 26px 22px rgba(46, 33, 27, 0.22)); transform: none; opacity: 1; }
+/* the object on show drifts and tilts slowly while its question is open */
+.fa-visual.active img.fa-render { animation: fa-bob 4.2s ease-in-out infinite; }
+@keyframes fa-bob { 50% { translate: 0 -12px; rotate: 4deg; } }
 
 @media (max-width: 900px) {
   .fa-visual-card { font-size: 1.55vh; }
-  .fa-panel-right img.fa-render { width: auto; height: 32vh; }
+  .fa-panel-right img.fa-render { width: auto; height: 22vh; }
   .fa-stage { grid-template-columns: 1fr; grid-template-rows: auto 40vh; }
   .fa-panel-left { padding: 32px 24px; }
   .fa-eyebrow { margin-bottom: 32px; }
@@ -213,5 +216,6 @@ void main() {
   .fa-content-wrap, .fa-row, .fa-icon .fa-v, .fa-icon .fa-h, .fa-panel-right img {
     transition-duration: 0.15s !important;
   }
+  .fa-visual.active img.fa-render { animation: none; }
 }
 `;e.s(["default",0,function({eyebrow:e="",items:o=r,defaultOpen:s=0,glow:f=!1}){let[l,c]=(0,a.useState)(s),[d,p]=(0,a.useState)(s);return(0,t.jsxs)(t.Fragment,{children:[(0,t.jsx)("style",{children:n}),(0,t.jsxs)("div",{className:"fa-stage",children:[(0,t.jsxs)("aside",{className:"fa-panel-left",children:[e?(0,t.jsx)("span",{className:"fa-eyebrow",children:e}):null,(0,t.jsx)("div",{className:"fa-faq",children:o.map((e,a)=>(0,t.jsxs)("div",{className:`fa-item${l===a?" open":""}`,children:[(0,t.jsxs)("button",{className:"fa-row",type:"button","aria-expanded":l===a,"aria-controls":`fa-answer-${e.num}`,id:`fa-question-${e.num}`,onClick:()=>{l===a?c(null):(c(a),p(a))},children:[(0,t.jsx)("span",{className:"fa-q",children:e.question}),(0,t.jsxs)("span",{className:"fa-icon","aria-hidden":"true",children:[(0,t.jsx)("span",{className:"fa-v"}),(0,t.jsx)("span",{className:"fa-h"})]})]}),(0,t.jsxs)("div",{className:"fa-body",id:`fa-answer-${e.num}`,role:"region","aria-labelledby":`fa-question-${e.num}`,"aria-hidden":l!==a,inert:l!==a,children:[(0,t.jsx)("div",{className:"fa-content-wrap",children:(0,t.jsx)("div",{className:"fa-content",children:(0,t.jsx)("p",{children:e.answer})})}),(0,t.jsx)("span",{className:"fa-spacer2"})]})]},e.num))})]}),(0,t.jsx)("aside",{className:"fa-panel-right","aria-hidden":"true",children:o.map((e,a)=>e.visual?(0,t.jsxs)("div",{className:`fa-visual${d===a?" active":""}`,style:{background:e.tone??"#ffe3d3"},children:[f&&(0,t.jsx)(i.Grain,{shape:"glow",colors:(0,i.glowOn)(e.tone??"#ffe3d3"),grain:.45,speed:.5,className:"fa-glow"}),(0,t.jsx)("div",{className:"fa-visual-card",children:e.visual})]},e.num):(0,t.jsx)("img",{className:d===a?"active":"",src:e.img,alt:"",draggable:!1},e.num))})]})]})}])}]);
